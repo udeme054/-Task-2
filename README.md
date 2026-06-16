@@ -45,5 +45,11 @@ Fulfillment Fractures: Combined structural leakages from Cancelled and Returned 
 
 ## Key Technical Takeaways 
 "This analysis proves that data analytics is far more than just plotting coordinates on charts. It requires building deep contextual narratives out of raw numbers, challenging systemic inefficiencies, and framing ambiguous behavioral footprints into crisp, executive-ready directives." 
+
+#Project Gallery
+1. Descriptive Statistics for EDA Project 2 using Advance Method
+
+![alt text](https://github.com/udeme054/-Task-2/blob/caba22b1517ba3618b75bf7b94a30287d98cddd0/Descriptive%20statistics%20for%20EDA%20Project%202%20advance%20method.jpg)
+
 Maintained and analyzed by Udeme Jackson.
 
