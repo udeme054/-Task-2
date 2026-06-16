@@ -1,4 +1,4 @@
-##E-Commerce Exploratory Data Analysis (EDA) Project 
+# DecodeLab internship Project  
 
 # Author
 Udeme Jackson, a Data analyst at DecodeLabs
