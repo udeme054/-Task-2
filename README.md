@@ -53,7 +53,7 @@ Fulfillment Fractures: Combined structural leakages from Cancelled and Returned 
 ![alt text](https://github.com/udeme054/-Task-2/blob/caba22b1517ba3618b75bf7b94a30287d98cddd0/Descriptive%20statistics%20for%20EDA%20Project%202%20advance%20method.jpg)
 
 2. Descriptive Statistics for EDA Project 2 using Basic Method
-![alt text](
+![alt text](https://github.com/udeme054/-Task-2/blob/3225c90438dd8d5fbaf76c231ce2d056748afd6d/Descriptive%20statistics%20for%20EDA%20Project%202%20basic%20method.jpg)
 
 Maintained and analyzed by Udeme Jackson.
 
