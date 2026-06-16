@@ -58,5 +58,8 @@ Fulfillment Fractures: Combined structural leakages from Cancelled and Returned 
 3. Key Summary and Observation for EDA Project 2
 ![alt text](https://github.com/udeme054/-Task-2/blob/10b97b64130d1c4132a19223a1ed3e3413edc562/Key%20summary%20and%20obervation%20for%20EDA%20Project%202.jpg)
 
+4. Outliers
+![alt text](https://github.com/udeme054/-Task-2/blob/1e7ac554cd0e65c92a8dbb0bb4594691aba588d9/Outliers.jpg)
+
 Maintained and analyzed by Udeme Jackson.
 
