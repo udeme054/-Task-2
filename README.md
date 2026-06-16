@@ -1,4 +1,4 @@
-#E-Commerce Exploratory Data Analysis (EDA) Project 
+##E-Commerce Exploratory Data Analysis (EDA) Project 
 
 # Author
 Udeme Jackson, a Data analyst at DecodeLabs
@@ -13,15 +13,15 @@ Descriptive Statistical Modeling: Implemented basic and advanced statistical pro
 Outlier Isolation: Built dynamic statistical fences via Interquartile Range (IQR) filtering to safely isolate extreme transactional volumes without skewing standard behavioral baselines. 
 Behavioral & Revenue Segmentation: Grouped transaction patterns across dimensions such as structural product tiers, temporal parameters, promotional usage, and payment configurations. 
 
-## Technical Visualizations & Data Architecture 
-### 1. Key Observation Summary (Pivot Tables) A multi-dimensional view mapping order distribution across months, status variations, product performance metrics, and preferred payment gateways. ![Key Observation Summary](1002312915.jpg) 
+## Technical Visualizations & Data Modelling 
+### 1. Key Observation Summary (Pivot Tables) A multi-dimensional view mapping order distribution across months, status variations, product performance metrics, and preferred payment gateways.
 
 ### 2. Descriptive Statistics (Basic Approach) Establishing baseline metrics including sums, counts, averages, and
-positional midpoints across structural numerical values. ![Basic Descriptive Statistics](1002312914.jpg) 
+positional midpoints across structural numerical values. 
 
-### 3. Advanced Statistical Profiling Deep-dive distribution mechanics exploring sample variances, standard errors, structural skewness, and confidence coefficients. ![Advanced Descriptive Statistics](1002312913.jpg) 
+### 3. Advanced Statistical Profiling Deep-dive distribution mechanics exploring sample variances, standard errors, structural skewness, and confidence coefficients.
 
-### 4. Outlier Detection Engine (IQR Framework) Isolating abnormal high-value transactions using rigorous mathematical boundaries ($Q3 + 1.5 \times IQR$). ![Outlier Detection Analysis](1002312912.jpg) 
+### 4. Outlier Detection Engine (IQR Framework) Isolating abnormal high-value transactions using rigorous mathematical boundaries ($Q3 + 1.5 \times IQR$).
 
 ## Strategic Business Insights 
 ### Financial & Volume Baselines 
