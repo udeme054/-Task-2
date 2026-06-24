@@ -31,7 +31,7 @@ To extract objective business narratives from the dataset, the analysis was brok
 
 ### Temporal Performance & Campaign Traction 
 
-1. Seasonality Constraints: Peak transaction velocities compressed tightly into June, followed by a sustained, steady tapering across Q3 and Q4. This indicates a high probability of structural summer market seasonality. 
+1. Seasonality Constraints: Peak transaction velocities compressed tightly into June, followed by a sustained, steady tapering across Q3 and Q4. This indicates a high probability of structural summer market seasonality.  
 2. Incentive Engineering: The "FREESHIP" promotional script dramatically outpaced fixed-rate markdown codes ("SAVE10", "WINTER15"), acting as the primary conversion catalyst for high-volume baskets. 
 3. Gateway Ecosystems: Digital transactions split clean down the middle, with Credit Cards and Online Wallets securing the highest absolute revenue share over physical cash alternatives. 
 
